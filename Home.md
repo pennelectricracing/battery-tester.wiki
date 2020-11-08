@@ -10,6 +10,8 @@ Supplies:
 
 IGBT (FF600R12ME4): The IGBT module is a transistor which has the high input impedance and switching speeds of a MOSFET with the low saturation voltage of a BJT. This component takes in signals from the MCU and drivers to control the charge/discharge of batteries.
 
+![IGBT Module](https://user-images.githubusercontent.com/14287399/98461305-adbf9600-2170-11eb-8a29-801513ff2699.png)
+
 Features:
 
 * Low V_CEsat (Saturation voltage, collector-emitter)
@@ -20,6 +22,8 @@ Features:
 * Standard housing
 
 MCU (STM32F777VIT6): The MCU is the brain of the board. It takes in signals, performs calculations, then outputs signals. It sends out \Enable, an active low signal, to the IGBT to turn it off if needed.
+
+![MCU](https://user-images.githubusercontent.com/14287399/98461328-e7909c80-2170-11eb-8f4c-ca17ae70a5a5.png)
 
 Features:
 
